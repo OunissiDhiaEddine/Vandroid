@@ -6,7 +6,7 @@ plugins {
     id("com.android.application") version "9.5.3"
 }
 
-val appVersion = "1.0.1"
+val appVersion = "1.0.2"
 
 //release builds are signed with the key described in keystore.properties, which isn't part of the repo
 val keystore = Properties().apply {

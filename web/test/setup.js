@@ -28,7 +28,9 @@ function setup({ config = {}, info = {}, fetch = () => ({ status: 404, body: '' 
     }
 
     globalThis.location = { href: 'https://www.youtube.com/tv', origin: 'https://www.youtube.com', search: '' }
+    globalThis.CSSStyleSheet = class { replaceSync() {} }
     globalThis.document = {
+        adoptedStyleSheets: [],
         addEventListener: () => {},
         querySelectorAll: () => [],
         getElementById: () => null,
@@ -45,7 +47,7 @@ function setup({ config = {}, info = {}, fetch = () => ({ status: 404, body: '' 
         }
     }
 
-    return { calls, FakeXHR, emit: (event, data) => globalThis.window.__vandroid.emit(event, data) };
+    return { calls, FakeXHR, emitDom: (type, event) => listeners[type]?.forEach((listener) => listener(event)), emit: (event, data) => globalThis.window.__vandroid.emit(event, data) };
 }
 
 function request(url) {

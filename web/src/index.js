@@ -35,6 +35,7 @@ if (location.host === 'www.youtube.com' && location.pathname === '/tv' && window
         'remove-super-resolution': require('./modules/remove-super-resolution'),
         'return-youtube-dislike': require('./modules/return-youtube-dislike'),
         'screensaver': require('./modules/screensaver'),
+        'show-video': require('./modules/show-video'),
         'settings': require('./modules/settings'),
         'speed-control': require('./modules/speed-control'),
         'sponsorblock': require('./modules/sponsorblock'),
