@@ -199,6 +199,7 @@
                 "check_again": "Erneut prüfen",
                 "available_title": "Vandroid {version} ist verfügbar",
                 "download_latest": "Neueste Version herunterladen",
+                "later": "Später",
                 "error_title": "Updates konnten nicht geprüft werden",
                 "error_detail": "Prüfe deine Verbindung und versuche es erneut oder öffne die Releases-Seite.",
                 "try_again": "Erneut versuchen"
