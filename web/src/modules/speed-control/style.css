@@ -1,0 +1,39 @@
+#vt-speed-indicator {
+    position: fixed;
+    bottom: 5.333rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 0.8rem 1.6rem;
+    border-radius: 1.5rem;
+    display: flex;
+    align-items: center;
+    z-index: 999999;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    pointer-events: none;
+}
+
+#vt-speed-indicator.visible {
+    opacity: 1;
+}
+
+.vt-speed-icon {
+    width: 1.6rem;
+    height: 1.6rem;
+    margin-right: 1.067rem;
+    font-size: 1.6rem;
+    font-family: 'YouTube Icons Outlined';
+}
+
+.vt-speed-icon::before {
+    content: '\edf6';
+}
+
+.vt-speed-text {
+    font-size: 1.2rem;
+    font-weight: 500;
+    min-width: 2rem;
+    text-align: right;
+}

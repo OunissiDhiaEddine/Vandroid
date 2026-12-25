@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="load_failed">Couldn\'t reach YouTube\n\nCheck your connection, then press A or tap to try again</string>
+    <string name="webview_outdated">Android System WebView is too old\n\nUpdate it from the Play Store, then open Vandroid again</string>
+    <string name="playing_in_background">Playing in the background</string>
+</resources>

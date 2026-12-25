@@ -1,0 +1,51 @@
+{
+    "general": {
+        "video_copied": "Tautan video disalin ke papan klip",
+        "dislikes": "Tidak Suka"
+    },
+    "settings": {
+        "generic": {
+            "title": "Pengaturan",
+            "button_label": "Buka Pengaturan Vandroid"
+        },
+        "adblock": {
+            "title": "Blokir Iklan",
+            "description": "Blokir iklan beranda dan video, tanpa perlu khawatir terdeteksi YouTube"
+        },
+        "sponsorblock": {
+            "title": "SponsorBlock",
+            "description": "Lewati segmen sponsor pada video YouTube berdasarkan basis data publik. Saat ini hanya mendukung fitur lewati sponsor."
+        },
+        "dearrow": {
+            "title": "DeArrow",
+            "description": "Mengganti judul dan gambar pratinjau video yang lebih akurat dan tidak sensasional dari basis data publik yang dihimpun bersama. Proses pengambilan informasi akan memperlambat pemuatan aplikasi Vandroid."
+        },
+        "dislikes": {
+            "title": "Kembalikan 'Tidak Suka'",
+            "description": "Gunakan API Return YouTube Dislike (returnyoutubedislike.com) untuk mengembalikan fitur info jumlah 'Tidak Suka' pada video YouTube. Proses pengambilan info ini akan memperlambat pemuatan video."
+        },
+        "remove_super_resolution": {
+            "title": "Hapus Resolusi Super",
+            "description": "Hapus pilihan kualitas \"Resolusi super\" (pembesaran AI) dari video beresolusi rendah"
+        },
+        "hide_shorts": {
+            "title": "Sembunyikan Shorts",
+            "description": "Sembunyikan Shorts YouTube dari halaman utama"
+        },
+        "hardware_decoding": {
+            "title": "Optimasi Grafis"
+        },
+        "low_memory_mode": {
+            "title": "Optimasi Memori",
+            "description": "Lakukan optimasi untuk perangkat bermemori rendah dengan mengurangi beberapa efek visual. Luncurkan ulang setelah mengubah."
+        },
+        "userstyles": {
+            "title": "Kustomisasi CSS (Userstyles)",
+            "warn_empty": "CSS tidak ditemukan",
+            "enable": "Aktifkan Userstyles"
+        }
+    },
+    "sponsorblock": {
+        "sponsor_skipped": "Sponsor dilewati"
+    }
+}

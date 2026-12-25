@@ -1,0 +1,10 @@
+/*css patches*/
+
+::-webkit-scrollbar { /*hide native scrollbars from enable_touch_support in touch-support.js*/
+    display: none;
+}
+
+body {
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}

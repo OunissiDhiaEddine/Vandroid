@@ -1,0 +1,68 @@
+div[idomkey="lazy-mdx-volume"] { /*hide ugly legacy volume indicator that appears when setVolume is called on player*/
+    display: none;
+}
+
+#vt-volume-indicator {
+    position: fixed;
+    bottom: 5.333rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 0.8rem 1.6rem;
+    border-radius: 1.5rem;
+    display: flex;
+    align-items: center;
+    z-index: 999999;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    pointer-events: none;
+}
+
+#vt-volume-indicator.visible {
+    opacity: 1;
+}
+
+.vt-volume-icon {
+    width: 1.6rem;
+    height: 1.6rem;
+    margin-right: 1.067rem;
+    font-size: 1.6rem;
+    font-family: 'YouTube Icons Outlined';
+}
+
+.vt-volume-icon.vt-volume-high::before {
+    content: '\ed89';
+}
+
+.vt-volume-icon.vt-volume-low::before {
+    content: '\ed8a';
+}
+
+.vt-volume-icon.vt-volume-muted::before {
+    content: '\e04e';
+}
+
+.vt-volume-bar-container {
+    width: 13.333rem;
+    height: 0.533rem;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 0.267rem;
+    overflow: hidden;
+}
+
+.vt-volume-bar {
+    height: 100%;
+    width: 50%;
+    background-color: white;
+    border-radius: 0.267rem;
+    transition: width 0.1s linear;
+}
+
+.vt-volume-text {
+    font-size: 1.2rem;
+    font-weight: 500;
+    min-width: 3.667rem;
+    text-align: right;
+    margin-left: 1.067rem;
+}

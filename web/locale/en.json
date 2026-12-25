@@ -1,0 +1,259 @@
+{
+    "general": {
+        "video_copied": "Video link copied to clipboard",
+        "dislikes": "Dislikes",
+        "encryption_error": {
+            "title": "Something went wrong",
+            "text": "This video couldn't be decoded. Movies aren't supported in Vandroid due to encryption. If this happens on other videos, try logging in or switching accounts.",
+            "switch_accounts": "Switch Accounts",
+            "okay": "Okay"
+        }
+    },
+    "settings": {
+        "generic": {
+            "title": "Settings",
+            "description": "Opens the Vandroid settings overlay. You can open it from anywhere by clicking the right stick",
+            "button_label": "Open Vandroid Settings",
+            "hint": "Use the D-pad to navigate",
+            "option_count": "{count} options",
+            "ratio": "{on} of {total}"
+        },
+        "categories": {
+            "general": {
+                "title": "General",
+                "description": "How Vandroid behaves."
+            },
+            "playback": {
+                "title": "Playback",
+                "description": "Control what plays and how videos are presented."
+            },
+            "appearance": {
+                "title": "Appearance",
+                "description": "Change what the interface shows and how it looks."
+            },
+            "controls": {
+                "title": "Controls & Devices",
+                "description": "Input methods and connected devices."
+            },
+            "advanced": {
+                "title": "Advanced",
+                "description": "Performance tweaks and optional features."
+            }
+        },
+        "sections": {
+            "behavior": "Behavior",
+            "updates": "Updates",
+            "content": "Content",
+            "quality": "Quality & Compatibility",
+            "interface": "Interface",
+            "userstyles": "Custom CSS",
+            "input": "Input",
+            "devices": "Devices",
+            "performance": "Performance",
+            "experimental": "Experimental"
+        },
+        "adblock": {
+            "title": "Block Ads",
+            "description": "Seamlessly blocks video and feed ads, not subject to YouTube's methods of preventing blockers"
+        },
+        "sponsorblock": {
+            "title": "SponsorBlock",
+            "description": "Skips sponsor segments in YouTube videos using a crowdsourced database",
+            "categories_link": "Segments to skip",
+            "categories": {
+                "sponsor": {
+                    "name": "Sponsor",
+                    "description": "Paid promotion, paid referrals and direct advertisements. Not for self-promotion or free shoutouts to causes/creators/websites/products they like."
+                },
+                "selfpromo": {
+                    "name": "Unpaid/Self Promotion",
+                    "description": "Similar to 'sponsor' except for unpaid or self promotion. This includes sections about merchandise, donations, or information about who they collaborated with."
+                },
+                "interaction": {
+                    "name": "Interaction Reminder (Subscribe)",
+                    "description": "When there is a short reminder to like, subscribe or follow them in the middle of content. If it is long or about something specific, it should be under self promotion instead."
+                },
+                "intro": {
+                    "name": "Intermission/Intro Animation",
+                    "description": "An interval without actual content. Could be a pause, static frame, repeating animation. This should not be used for transitions containing information."
+                },
+                "outro": {
+                    "name": "Endcards/Credits",
+                    "description": "Credits or when the YouTube endcards appear. Not for conclusions with information."
+                },
+                "preview": {
+                    "name": "Preview/Recap",
+                    "description": "Collection of clips that show what is coming up in in this video or other videos in a series where all information is repeated later in the video."
+                },
+                "hook": {
+                    "name": "Hook/Greetings",
+                    "description": "Narrated trailers for the upcoming video, greetings and goodbyes. This should not skip conclusions with information."
+                },
+                "filler": {
+                    "name": "Tangents/Jokes",
+                    "description": "Tangential scenes or jokes that are not required to understand the main content of the video. This should not include segments providing context or background details. This is a very aggressive category meant for when you aren't in the mood for 'fun'."
+                }
+            }
+        },
+        "dearrow": {
+            "title": "DeArrow",
+            "description": "Replaces titles and thumbnails with more accurate, less sensationalized versions from a public crowdsourced database. Slows down loading, as it has to fetch info from the server"
+        },
+        "dislikes": {
+            "title": "Return Dislikes",
+            "description": "Uses community data from the Return YouTube Dislike API (returnyoutubedislike.com) to show rough dislike counts. Slows down video loading, as it has to fetch info from the server"
+        },
+        "remove_super_resolution": {
+            "title": "Remove Super Resolution",
+            "description": "Remove \"Super resolution\" (AI upscaled) qualities from low quality videos"
+        },
+        "hide_shorts": {
+            "title": "Hide Shorts",
+            "description": "Hides YouTube Shorts from the homepage"
+        },
+        "guide_tabs": {
+            "title": "Guide Tabs",
+            "description": "Choose which sidebar guide tabs are shown. It's recommended to keep Home enabled. Relaunch after changing",
+            "tabs": {
+                "search": "Search",
+                "home": "Home",
+                "shorts": "Shorts",
+                "subscriptions": "Subscriptions",
+                "library": "Library",
+                "gaming": "Gaming",
+                "music": "Music",
+                "news": "News",
+                "podcasts": "Podcasts",
+                "movies_and_tv": "Movies & TV",
+                "live": "Live",
+                "sports": "Sports"
+            }
+        },
+        "unlock_resolution": {
+            "title": "Unlock Resolution",
+            "description": "Removes monitor resolution cap and allows you to watch videos at any resolution. Relaunch after toggling"
+        },
+        "h264ify": {
+            "title": "Filter Video Codecs",
+            "description": "Codec filtering options. Relaunch after toggling any of the options.",
+            "enable_title": "Enable codec filter (h264ify)",
+            "enable_description": "Enables the codec filter. This can help with performance and battery life on slower devices, but may reduce the available resolutions.",
+            "disable_codec_title": "Disable {codec}",
+            "disable_codec_description": "Block {codec} streams.",
+            "codecs_link": "Blocked codecs"
+        },
+        "block_continue_watching": {
+            "title": "Block Continue Watching",
+            "description": "Blocks the \"Video paused. Continue watching?\" prompt that appears after being idle for a while"
+        },
+        "hardware_decoding": {
+            "title": "Hardware Decoding",
+            "description": "Only plays video formats your device can decode in hardware, which keeps it smooth, cool and easy on the battery. Relaunch after toggling"
+        },
+        "low_memory_mode": {
+            "title": "Low Memory Mode",
+            "description": "Tells YouTube to enable low memory mode, which may improve performance on slower devices at the cost of some visual effects. Relaunch after toggling"
+        },
+        "pause_on_blur": {
+            "title": "Pause in Background",
+            "description": "Pauses the video when you leave Vandroid or turn the screen off. Turn this off to keep listening in the background"
+        },
+        "default_guest_mode": {
+            "title": "Default Guest Mode",
+            "description": "Automatically enter guest mode on launch"
+        },
+        "screensaver_enabled": {
+            "title": "Screensaver Dimmer",
+            "description": "Dims the screen after a period of inactivity when menus are idle or video is paused"
+        },
+        "screensaver_timeout": {
+            "title": "Dim After",
+            "description": "How long Vandroid waits without any input before dimming"
+        },
+        "screensaver_dim_percentage": {
+            "title": "Dimming Level",
+            "description": "How dark the screen gets. 100% turns it fully black"
+        },
+        "features": {
+            "title": "Features",
+            "notice_title": "Not part of the default experience",
+            "notice_description": "These optional features extend Vandroid beyond the standard TV YouTube experience. Enable them below to acknowledge that they rely on internal YouTube behavior and may change or stop working without notice.",
+            "enable_title": "Enable optional features",
+            "enable_description": "I understand that these features are outside Vandroid's default experience and may change or break.",
+            "settings": {
+                "music_mode": {
+                    "title": "Music Mode",
+                    "description": "Adds a Music Mode toggle to the video settings menu for audio-only playback using YouTube's native music view."
+                },
+                "remaining_time": {
+                    "title": "Show Remaining Time",
+                    "description": "Displays the remaining video runtime in the player overlay instead of the elapsed time. Takes current playback speed into account. Press R to toggle it for the current video."
+                },
+                "ultrawide": {
+                    "title": "Ultrawide Support",
+                    "description": "Expands the interface to fill ultrawide displays. May look buggy and weird in some ways."
+                }
+            }
+        },
+        "userstyles": {
+            "title": "Custom CSS (Userstyles)",
+            "description": "Add your own .css files to customize the interface. Changes are applied automatically",
+            "warn_empty": "No userstyles found",
+            "enable": "Enable Userstyles",
+            "manage_link": "Manage userstyles",
+            "add": "Add .css files",
+            "remove_disabled": "Remove the ones that are turned off"
+        },
+        "touch_overlay": {
+            "title": "Touch Overlay",
+            "description": "Shows on-screen controls when you touch the screen. Not needed if your device has buttons"
+        },
+        "device_discoverability": {
+            "title": "Device Discoverability",
+            "description": "Allows Vandroid to be discovered by the YouTube mobile app on devices within the same local network. Relaunch after toggling"
+        },
+        "about": {
+            "title": "About",
+            "description": "YouTube for TV, on your Android handheld",
+            "version": "Version {version}",
+            "device_label": "Device",
+            "view_github": "View on GitHub",
+            "latest_releases": "Latest releases",
+            "updates": {
+                "idle_title": "Updates",
+                "idle_detail": "Check whether a newer version of Vandroid is available.",
+                "check_now": "Check for updates",
+                "checking_title": "Checking for updates…",
+                "checking_detail": "Looking for the newest Vandroid release.",
+                "checking_button": "Checking…",
+                "current_title": "You’re up to date",
+                "current_detail": "Vandroid {version} is the newest version available.",
+                "check_again": "Check again",
+                "available_title": "Vandroid {version} is available",
+                "available_detail": "Download the new APK and open it to update. Your settings and account are kept.",
+                "download_latest": "Download latest version",
+                "error_title": "Couldn’t check for updates",
+                "error_detail": "Check your connection and try again, or open the releases page.",
+                "try_again": "Try again"
+            }
+        },
+        "update_check": {
+            "title": "Check for Updates",
+            "description": "Looks for a new version when Vandroid starts, and shows a message if there is one"
+        },
+        "swap_ab": {
+            "title": "Swap A and B",
+            "description": "Swaps the A and B buttons, for controllers with a Nintendo layout"
+        }
+    },
+    "sponsorblock": {
+        "sponsor_skipped": "Sponsor skipped",
+        "selfpromo_skipped": "Self Promo skipped",
+        "interaction_skipped": "Interaction skipped",
+        "intro_skipped": "Intro skipped",
+        "outro_skipped": "Outro skipped",
+        "preview_skipped": "Preview skipped",
+        "hook_skipped": "Hook/Greetings skipped",
+        "filler_skipped": "Tangents/Jokes skipped"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "general": {
+        "video_copied": "Link videa kopiran u međuspremnik",
+        "dislikes": "Palac dolje"
+    },
+    "settings": {
+        "adblock": {
+            "title": "Bloker Reklama",
+            "description": "Besprijekorno blokira video i feed oglase, ne podliježe YouTubeovim metodama protiv blokiranja"
+        },
+        "dearrow": {
+            "title": "DeArrow",
+            "description": "Zamjenjuje naslove i sličice točnijim, manje senzacionalističkim verzijama iz javne baze podataka koju prikupljaju korisnici. Usporava učitavanje jer mora dohvaćati informacije s poslužitelja"
+        },
+        "dislikes": {
+            "title": "Vratite donji palac",
+            "description": "Koristi YouTube API za vraćanje palca prema dolje (returnyoutubedislike.com) za ponovno dodavanje oznake 'nesviđa mi se' na YouTube. Usporava učitavanje videozapisa jer mora dohvaćati informacije s poslužitelja"
+        },
+        "hardware_decoding": {
+            "title": "Hardversko Dekodiranje"
+        },
+        "low_memory_mode": {
+            "title": "Režim za Nisku Memoriju",
+            "description": "Uputuje YouTube-u da omogući način rada s malo memorije, što može poboljšati pokretanje na sporijim uređajima, ali na štetu nekih vizualnih efekata. Ponovno pokrenite nakon prebacivanja."
+        },
+        "userstyles": {
+            "title": "Prilagođeni CSS (korisnički stilovi)"
+        }
+    }
+}

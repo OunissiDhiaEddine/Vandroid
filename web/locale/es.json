@@ -1,0 +1,234 @@
+{
+    "general": {
+        "video_copied": "Enlace del vídeo copiado al portapapeles",
+        "dislikes": "No me gusta",
+        "encryption_error": {
+            "title": "Se ha producido un error",
+            "text": "No se ha podido decodificar este vídeo. Las películas no son compatibles con Vandroid debido al cifrado. Si te pasa con otros vídeos, prueba a iniciar sesión o a cambiar de cuenta.",
+            "switch_accounts": "Cambiar de cuenta",
+            "okay": "Aceptar"
+        }
+    },
+    "settings": {
+        "generic": {
+            "title": "Ajustes",
+            "button_label": "Abrir ajustes de Vandroid",
+            "option_count": "{count} opciones",
+            "ratio": "{on} de {total}"
+        },
+        "categories": {
+            "general": {
+                "title": "General"
+            },
+            "playback": {
+                "title": "Reproducción",
+                "description": "Controla qué se reproduce y cómo se muestran los vídeos."
+            },
+            "appearance": {
+                "title": "Apariencia",
+                "description": "Cambia lo que muestra la interfaz y su aspecto."
+            },
+            "controls": {
+                "title": "Controles y dispositivos",
+                "description": "Métodos de entrada y dispositivos conectados."
+            },
+            "advanced": {
+                "title": "Avanzado",
+                "description": "Ajustes de rendimiento y funciones opcionales."
+            }
+        },
+        "sections": {
+            "behavior": "Comportamiento",
+            "updates": "Actualizaciones",
+            "content": "Contenido",
+            "quality": "Calidad y compatibilidad",
+            "interface": "Interfaz",
+            "userstyles": "CSS personalizado",
+            "input": "Entrada",
+            "devices": "Dispositivos",
+            "performance": "Rendimiento",
+            "experimental": "Experimental"
+        },
+        "adblock": {
+            "title": "Bloquear anuncios",
+            "description": "Bloquea de forma fluida los anuncios de los vídeos y del feed, y no le afectan los métodos de YouTube contra los bloqueadores"
+        },
+        "sponsorblock": {
+            "title": "SponsorBlock",
+            "description": "Omite los segmentos patrocinados de los vídeos de YouTube usando una base de datos colaborativa",
+            "categories_link": "Segmentos que omitir",
+            "categories": {
+                "sponsor": {
+                    "name": "Patrocinador",
+                    "description": "Promoción pagada, referidos pagados y anuncios directos. No para autopromoción ni para menciones gratuitas a causas/creadores/webs/productos que les gustan."
+                },
+                "selfpromo": {
+                    "name": "Promoción no pagada/Autopromoción",
+                    "description": "Igual que «patrocinador», pero para promoción no pagada o autopromoción. Incluye secciones sobre productos propios, donaciones o información sobre con quién han colaborado."
+                },
+                "interaction": {
+                    "name": "Recordatorio de interacción (suscribirse)",
+                    "description": "Cuando hay un breve recordatorio para dar me gusta, suscribirse o seguirles en mitad del contenido. Si es largo o trata sobre algo concreto, debería ir en autopromoción."
+                },
+                "intro": {
+                    "name": "Pausa/Animación de introducción",
+                    "description": "Un intervalo sin contenido real. Puede ser una pausa, una imagen fija o una animación que se repite. No debe usarse para transiciones que contengan información."
+                },
+                "outro": {
+                    "name": "Pantallas finales/Créditos",
+                    "description": "Créditos o el momento en que aparecen las pantallas finales de YouTube. No para conclusiones con información."
+                },
+                "preview": {
+                    "name": "Avance/Resumen",
+                    "description": "Recopilación de clips que muestran lo que viene en este vídeo o en otros vídeos de una serie, cuando toda la información se repite más adelante en el vídeo."
+                },
+                "hook": {
+                    "name": "Gancho/Saludos",
+                    "description": "Avances narrados del vídeo que viene, saludos y despedidas. No debe omitir conclusiones con información."
+                },
+                "filler": {
+                    "name": "Divagaciones/Bromas",
+                    "description": "Escenas que se van por las ramas o bromas que no son necesarias para entender el contenido principal del vídeo. No debe incluir segmentos que aporten contexto o detalles de fondo. Es una categoría muy agresiva, pensada para cuando no estás de humor para «diversión»."
+                }
+            }
+        },
+        "dearrow": {
+            "title": "DeArrow",
+            "description": "Sustituye títulos y miniaturas por versiones más precisas y menos sensacionalistas de una base de datos pública y colaborativa. Ralentiza la carga, ya que tiene que obtener información del servidor"
+        },
+        "dislikes": {
+            "title": "Recuperar «No me gusta»",
+            "description": "Usa datos de la comunidad de la API de Return YouTube Dislike (returnyoutubedislike.com) para mostrar un recuento aproximado de «No me gusta». Ralentiza la carga de los vídeos, ya que tiene que obtener información del servidor"
+        },
+        "remove_super_resolution": {
+            "title": "Quitar superresolución",
+            "description": "Quita las calidades «Superresolución» (escaladas con IA) de los vídeos de baja calidad"
+        },
+        "hide_shorts": {
+            "title": "Ocultar Shorts",
+            "description": "Oculta los Shorts de YouTube de la página principal"
+        },
+        "guide_tabs": {
+            "title": "Pestañas de la guía",
+            "description": "Elige qué pestañas de la guía lateral se muestran. Desactiva una pestaña para ocultarla. Reinicia la aplicación tras cambiarlo",
+            "tabs": {
+                "search": "Buscar",
+                "shorts": "Shorts",
+                "subscriptions": "Suscripciones",
+                "library": "Biblioteca",
+                "gaming": "Videojuegos",
+                "music": "Música",
+                "news": "Noticias",
+                "podcasts": "Podcasts",
+                "movies_and_tv": "Películas y TV",
+                "live": "En directo",
+                "sports": "Deportes"
+            }
+        },
+        "unlock_resolution": {
+            "title": "Desbloquear resolución",
+            "description": "Quita el límite de resolución del monitor y te permite ver vídeos a cualquier resolución. Reinicia la aplicación tras cambiarlo"
+        },
+        "h264ify": {
+            "title": "Filtrar códecs de vídeo",
+            "description": "Opciones de filtrado de códecs. Reinicia la aplicación tras cambiar cualquiera de las opciones.",
+            "enable_title": "Activar filtro de códecs (h264ify)",
+            "enable_description": "Activa el filtro de códecs. Puede mejorar el rendimiento y la duración de la batería en dispositivos lentos, pero puede reducir las resoluciones disponibles.",
+            "disable_codec_title": "Desactivar {codec}",
+            "disable_codec_description": "Bloquea los flujos {codec}.",
+            "codecs_link": "Códecs bloqueados"
+        },
+        "block_continue_watching": {
+            "title": "Bloquear «¿Seguir viendo?»",
+            "description": "Bloquea el aviso «Vídeo en pausa. ¿Quieres seguir viendo?» que aparece tras un rato de inactividad"
+        },
+        "hardware_decoding": {
+            "title": "Decodificación por hardware"
+        },
+        "low_memory_mode": {
+            "title": "Modo de poca memoria",
+            "description": "Pide a YouTube que active el modo de poca memoria, que puede mejorar el rendimiento en dispositivos lentos a costa de algunos efectos visuales. Reinicia la aplicación tras cambiarlo"
+        },
+        "default_guest_mode": {
+            "title": "Modo invitado por defecto",
+            "description": "Entra automáticamente en modo invitado al abrir la aplicación"
+        },
+        "screensaver_enabled": {
+            "title": "Atenuar por inactividad",
+            "description": "Oscurece la pantalla tras un tiempo de inactividad cuando no se usan los menús o el vídeo está en pausa"
+        },
+        "screensaver_timeout": {
+            "title": "Atenuar tras",
+            "description": "Cuánto tiempo espera Vandroid sin ninguna interacción antes de atenuar la pantalla"
+        },
+        "screensaver_dim_percentage": {
+            "title": "Nivel de atenuación",
+            "description": "Cuánto se oscurece la pantalla. Con un 100 % se queda totalmente negra"
+        },
+        "features": {
+            "title": "Funciones",
+            "notice_title": "No forma parte de la experiencia predeterminada",
+            "notice_description": "Estas funciones opcionales amplían Vandroid más allá de la experiencia estándar de YouTube para TV. Actívalas a continuación para confirmar que dependen del funcionamiento interno de YouTube y que pueden cambiar o dejar de funcionar sin previo aviso.",
+            "enable_title": "Activar funciones opcionales",
+            "enable_description": "Entiendo que estas funciones quedan fuera de la experiencia predeterminada de Vandroid y que pueden cambiar o dejar de funcionar.",
+            "settings": {
+                "music_mode": {
+                    "title": "Modo música",
+                    "description": "Añade un interruptor de Modo música al menú de ajustes del vídeo para reproducir solo el audio con la vista de música nativa de YouTube."
+                },
+                "remaining_time": {
+                    "title": "Mostrar tiempo restante",
+                    "description": "Muestra el tiempo que le queda al vídeo en el reproductor en lugar del tiempo transcurrido. Tiene en cuenta la velocidad de reproducción actual. Pulsa R para activarlo o desactivarlo en el vídeo actual."
+                },
+                "ultrawide": {
+                    "title": "Compatibilidad con ultrapanorámicos"
+                }
+            }
+        },
+        "userstyles": {
+            "title": "CSS personalizado (estilos de usuario)",
+            "warn_empty": "No se han encontrado estilos de usuario",
+            "enable": "Activar estilos de usuario",
+            "manage_link": "Gestionar estilos de usuario"
+        },
+        "touch_overlay": {
+            "title": "Controles táctiles"
+        },
+        "device_discoverability": {
+            "title": "Visibilidad del dispositivo",
+            "description": "Permite que la aplicación móvil de YouTube encuentre Vandroid desde dispositivos de la misma red local. Reinicia la aplicación tras cambiarlo"
+        },
+        "about": {
+            "title": "Acerca de",
+            "version": "Versión {version}",
+            "view_github": "Ver en GitHub",
+            "latest_releases": "Últimas versiones",
+            "updates": {
+                "idle_title": "Actualizaciones",
+                "idle_detail": "Comprueba si hay una versión más reciente de Vandroid.",
+                "check_now": "Buscar actualizaciones",
+                "checking_title": "Buscando actualizaciones…",
+                "checking_detail": "Buscando la versión más reciente de Vandroid.",
+                "checking_button": "Buscando…",
+                "current_title": "Tienes la última versión",
+                "current_detail": "Vandroid {version} es la versión más reciente disponible.",
+                "check_again": "Volver a comprobar",
+                "available_title": "Vandroid {version} ya está disponible",
+                "download_latest": "Descargar la última versión",
+                "error_title": "No se han podido buscar actualizaciones",
+                "error_detail": "Comprueba tu conexión y vuelve a intentarlo, o abre la página de versiones.",
+                "try_again": "Reintentar"
+            }
+        }
+    },
+    "sponsorblock": {
+        "sponsor_skipped": "Patrocinio omitido",
+        "selfpromo_skipped": "Autopromoción omitida",
+        "interaction_skipped": "Interacción omitida",
+        "intro_skipped": "Introducción omitida",
+        "outro_skipped": "Cierre omitido",
+        "preview_skipped": "Avance omitido",
+        "hook_skipped": "Gancho/saludos omitidos",
+        "filler_skipped": "Divagaciones/bromas omitidas"
+    }
+}
