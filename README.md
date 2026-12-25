@@ -12,9 +12,9 @@
 
 </div>
 
-The YouTube app on handhelds like the Retroid Pocket 5 is made for fingers. Vandroid gives you the interface YouTube makes for consoles and TVs instead, which is made for a controller, and adds the features that make [VacuumTube](https://github.com/shy1132/VacuumTube) great on desktop.
+The YouTube app on handhelds like the Retroid Pocket 5 is made for fingers. Vandroid gives you the interface YouTube makes for consoles and TVs instead, which is made for a controller, and adds the features that make VacuumTube great on desktop.
 
-It's an Android-only port of VacuumTube. It is not a custom YouTube client: it opens the official TV interface in Android's own WebView and improves it from there.
+Vandroid is an Android fork of [VacuumTube](https://github.com/shy1132/VacuumTube) by [shy](https://github.com/shy1132), and most of what it does is their work. It is not a custom YouTube client: it opens the official TV interface in Android's own WebView and improves it from there.
 
 ## Features
 
