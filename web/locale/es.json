@@ -215,6 +215,7 @@
                 "check_again": "Volver a comprobar",
                 "available_title": "Vandroid {version} ya está disponible",
                 "download_latest": "Descargar la última versión",
+                "later": "Más tarde",
                 "error_title": "No se han podido buscar actualizaciones",
                 "error_detail": "Comprueba tu conexión y vuelve a intentarlo, o abre la página de versiones.",
                 "try_again": "Reintentar"

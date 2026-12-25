@@ -80,7 +80,7 @@ If A and B feel the wrong way around, turn on **Swap A and B** in *Controls & De
 
 Click the right stick anywhere, or go to YouTube's own settings and pick Vandroid at the top. Everything except ad blocking, hardware decoding, casting, pausing in the background and the update check is off until you turn it on.
 
-SponsorBlock, DeArrow and Return YouTube Dislike ask their own servers about the videos you see, and only when they're on. The update check asks GitHub for the latest version once per launch.
+SponsorBlock, DeArrow and Return YouTube Dislike ask their own servers about the videos you see, and only when they're on. The update check asks GitHub for the latest version once per launch, and Vandroid asks you to update when there is one.
 
 ## Building
 

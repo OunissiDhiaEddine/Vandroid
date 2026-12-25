@@ -232,6 +232,7 @@
                 "available_title": "Vandroid {version} is available",
                 "available_detail": "Download the new APK and open it to update. Your settings and account are kept.",
                 "download_latest": "Download latest version",
+                "later": "Later",
                 "error_title": "Couldn’t check for updates",
                 "error_detail": "Check your connection and try again, or open the releases page.",
                 "try_again": "Try again"

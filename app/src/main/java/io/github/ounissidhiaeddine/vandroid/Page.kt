@@ -11,6 +11,10 @@ class Page(context: Context) : WebView(context) {
     var staysVisible = false
 
     init {
+        //webview can give a video its own surface, which sometimes stays black until something is drawn over it.
+        //it never does that inside of a hardware layer
+        setLayerType(View.LAYER_TYPE_HARDWARE, null)
+
         setBackgroundColor(context.getColor(R.color.background))
         isVerticalScrollBarEnabled = false
         isHorizontalScrollBarEnabled = false

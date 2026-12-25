@@ -216,6 +216,7 @@
                 "check_again": "Vérifier à nouveau",
                 "available_title": "Vandroid {version} est disponible",
                 "download_latest": "Télécharger la dernière version",
+                "later": "Plus tard",
                 "error_title": "Impossible de rechercher les mises à jour",
                 "error_detail": "Vérifiez votre connexion Internet et réessayez, ou consultez la page des versions.",
                 "try_again": "Réessayer"
