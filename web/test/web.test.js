@@ -104,6 +104,31 @@ test('only codecs with a hardware decoder are offered', () => {
     assert.equal(load({ hardware_decoding: false })('av01.0.09M.08'), true)
 })
 
+test('a playing video that youtube left hidden is shown', () => {
+    const { emitDom } = setup()
+    require('../src/modules/show-video')()
+
+    const classes = new Set()
+    const video = { paused: false, currentTime: 1, style: { display: 'none' }, classList: { add: (name) => classes.add(name), remove: (name) => classes.delete(name) } }
+    const play = (changes = {}) => {
+        Object.assign(video, changes)
+        video.currentTime += 0.25;
+        emitDom('timeupdate', { target: video })
+        return classes.has('vt-shown');
+    }
+
+    assert.equal(play(), false) //not right away
+    assert.equal(play(), true)
+    assert.equal(play({ style: { display: '' } }), false) //the player did it by itself
+    play({ style: { display: 'none' } })
+    assert.equal(play(), true)
+    emitDom('emptied', { target: video })
+    assert.equal(classes.size, 0)
+    assert.equal(play({ paused: true }), false)
+    play({ paused: false, parentElement: { querySelector: () => ({}) } })
+    assert.equal(play(), false) //360° video
+})
+
 test('settings missing from the stored config use the defaults', () => {
     setup({ config: { volume: 40 } })
     const config = require('../src/config').get()
